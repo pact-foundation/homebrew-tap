@@ -223,7 +223,8 @@ APP_NAME="pact"
             echo "      rescue" >&3
             echo "        final_json = {}" >&3
             echo "      end" >&3
-            echo "      puts \"Final requests: #{final_json.dig(\"metrics\", \"requests\") || 0}\"" >&3
+            echo "      final_requests = final_json.dig(\"metrics\", \"requests\") || 0" >&3
+            echo "      puts \"Final requests: #{final_requests}\"" >&3
             echo "" >&3
             echo "      # Shutdown mock server" >&3
             echo "      system(bin/\"$APP_NAME\", \"mock\", \"shutdown\", \"--mock-server-id\", mock_id, \"--port\", \"1234\")" >&3

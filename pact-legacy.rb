@@ -2,7 +2,7 @@ class PactLegacy < Formula
   desc "Standalone pact CLI executable using the Ruby Pact impl and Traveling Ruby"
   homepage "https://github.com/pact-foundation/pact-standalone"
   license "MIT"
-  deprecate! date: "2027-01-01", because: :reason, replacement_formula: "pact-foundation/tap/pact"
+  deprecate! date: "2027-01-01", because: "is in maintenance mode", replacement_formula: "pact-foundation/tap/pact"
 
   on_macos do
     on_intel do

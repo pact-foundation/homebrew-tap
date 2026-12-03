@@ -203,7 +203,8 @@ class Pact < Formula
       rescue
         final_json = {}
       end
-      puts "Final requests: #{final_json.dig("metrics", "requests") || 0}"
+      final_requests = final_json.dig("metrics", "requests") || 0
+      puts "Final requests: #{final_requests}"
 
       # Shutdown mock server
       system(bin/"pact", "mock", "shutdown", "--mock-server-id", mock_id, "--port", "1234")
