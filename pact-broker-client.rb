@@ -16,25 +16,25 @@ class PactBrokerClient < Formula
 
   on_macos do
     on_intel do
-      url "https://github.com/pact-foundation/pact-broker-cli/releases/download/v1.0.0/pact-broker-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "62ba5720e4988656340a74f56b003ed0166e15d10efdf16f4cc538bc7e0ede0c"
+      url "https://github.com/pact-foundation/pact-broker-cli/releases/download/v1.0.1/pact-broker-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "80881a5776e16c47cf85ff2109be325714998a0adc24857e774e135e327fb24b"
     end
 
     on_arm do
-      url "https://github.com/pact-foundation/pact-broker-cli/releases/download/v1.0.0/pact-broker-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "42d0f40920dc8b89b57fb42a41323b0e045f32a67f009d9636355efc9e96303d"
+      url "https://github.com/pact-foundation/pact-broker-cli/releases/download/v1.0.1/pact-broker-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "576db5e4bb1487e1dd0b4d8af42d362c9e0966606a1bd7a9fe6cf88f66a59757"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/pact-foundation/pact-broker-cli/releases/download/v1.0.0/pact-broker-cli-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "976f84bc1dd74c193691e607bc57bbdd20ec3720ef660c8b3533ddd86c394fb5"
+      url "https://github.com/pact-foundation/pact-broker-cli/releases/download/v1.0.1/pact-broker-cli-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "e5113b75e39f64359eb7b8bd1543849bc3324aa396086da703394c260b8debbd"
     end
 
     on_arm do
-      url "https://github.com/pact-foundation/pact-broker-cli/releases/download/v1.0.0/pact-broker-cli-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "f40461ccfcbc21d95a079503fd1b817ad7d86cb55b80e28de90138f3377f41f8"
+      url "https://github.com/pact-foundation/pact-broker-cli/releases/download/v1.0.1/pact-broker-cli-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "0b15da3a7c7ce036754617b2c461caf5ba3dff5bbeb37dff9c291e8cb35bfc06"
     end
   end
 
