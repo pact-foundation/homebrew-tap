@@ -16,25 +16,25 @@ class Pact < Formula
 
   on_macos do
     on_intel do
-      url "https://github.com/pact-foundation/pact-cli/releases/download/v1.0.0/pact-x86_64-apple-darwin.tar.xz"
-      sha256 "401c0bdd4b1d81a9753045f58b27e4c580ca079acefceaa7b38e523d440a34ae"
+      url "https://github.com/pact-foundation/pact-cli/releases/download/v1.0.1/pact-x86_64-apple-darwin.tar.xz"
+      sha256 "a43b209e2185e202e59ab5a7179d5a9ff18aa5b1c4b2ad15c44ec5ca607c9c51"
     end
 
     on_arm do
-      url "https://github.com/pact-foundation/pact-cli/releases/download/v1.0.0/pact-aarch64-apple-darwin.tar.xz"
-      sha256 "6334ed9f4b5f535734f78e2ab45843656c4034ca966b72469028e55efeba043c"
+      url "https://github.com/pact-foundation/pact-cli/releases/download/v1.0.1/pact-aarch64-apple-darwin.tar.xz"
+      sha256 "3766f22c57bafc6bdbbb33a816220b02d76713e44f163b649e61048e837f2707"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/pact-foundation/pact-cli/releases/download/v1.0.0/pact-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "d1c7777781e555507c58b1964e9086b3ea07782ff3ee394efb420130a4476f8b"
+      url "https://github.com/pact-foundation/pact-cli/releases/download/v1.0.1/pact-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "3539156319fc78b7804ad90c70ee36433b4f878c392768976f41501ba00f2fec"
     end
 
     on_arm do
-      url "https://github.com/pact-foundation/pact-cli/releases/download/v1.0.0/pact-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "ea0b0eff19e0d1e15d92143fb4b37486bd838b8136aec500d5a3c1147902b37e"
+      url "https://github.com/pact-foundation/pact-cli/releases/download/v1.0.1/pact-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "0a70f2f85b7c264be41001202624df095c8d382d29810c2c0ecd6f9f2f16e180"
     end
   end
 
