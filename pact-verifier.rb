@@ -1,28 +1,28 @@
 class PactVerifier < Formula
   desc "Standalone Pact Verifier CLI executable using the Rust Pact impl"
   homepage "https://github.com/pact-foundation/pact-reference"
-  version "1.5.1"
+  version "1.5.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/pact-foundation/pact-reference/releases/download/pact_verifier_cli-v1.5.1/pact-verifier-macos-aarch64.gz"
-      sha256 "40fdad8d7c9bd20a10257905f14a9c7aea26916fcb085d0325de9d04525b70bb"
+      url "https://github.com/pact-foundation/pact-reference/releases/download/pact_verifier_cli-v1.5.2/pact-verifier-macos-aarch64.gz"
+      sha256 "049727114152dea3f987f39caf54168328ae52e46c7634242f970be584fcfe34"
     end
     on_intel do
-      url "https://github.com/pact-foundation/pact-reference/releases/download/pact_verifier_cli-v1.5.1/pact-verifier-macos-x86_64.gz"
-      sha256 "a5957824ce5558c305ff2599782f1793c73bfe203f5957565b363726a186190f"
+      url "https://github.com/pact-foundation/pact-reference/releases/download/pact_verifier_cli-v1.5.2/pact-verifier-macos-x86_64.gz"
+      sha256 "19db16c1868fce00777051f6de4694d3ef51e524ed94533bd4b1900741791178"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pact-foundation/pact-reference/releases/download/pact_verifier_cli-v1.5.1/pact-verifier-linux-aarch64.gz"
-      sha256 "79ffd62ac38c7122ff69249a34aa0bb224f98e5793550ba9c257559609e83be3"
+      url "https://github.com/pact-foundation/pact-reference/releases/download/pact_verifier_cli-v1.5.2/pact-verifier-linux-aarch64.gz"
+      sha256 "82d538b77a6ec363261829825c4eca80b2217409e2b8835aebac86282b1c4f2c"
     end
     on_intel do
-      url "https://github.com/pact-foundation/pact-reference/releases/download/pact_verifier_cli-v1.5.1/pact-verifier-linux-x86_64.gz"
-      sha256 "42d36282ffd477ab4770e29335747dead1eac3fab2bc850f7b8b94efa1d2fa67"
+      url "https://github.com/pact-foundation/pact-reference/releases/download/pact_verifier_cli-v1.5.2/pact-verifier-linux-x86_64.gz"
+      sha256 "55d6428a844d544e34100ab1767cb8942d990dd6bf17e7a92576dda43ba9eb60"
     end
   end
 
